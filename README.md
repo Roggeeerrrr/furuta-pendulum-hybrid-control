@@ -14,8 +14,8 @@
 ---
 
 ## Demo Video & Release Downloads
-* **Demo Video (03:39 MP4) & Full Release:** [GitHub Release v1.0](https://github.com/Roggeeerrrr/furuta-pendulum-hybrid-control/releases/tag/v1.0)
-* **Direct Video Download:** [Furuta_Pendulum_Demo_Video.mp4](https://github.com/Roggeeerrrr/furuta-pendulum-hybrid-control/releases/download/v1.0/Furuta_Pendulum_Demo_Video.mp4)
+* **Demo Video (03:39 MP4 — Google Drive):** [Watch Demo Video](https://drive.google.com/file/d/1tR4BLQq2hpWhlMITwxBnrpKyLgaKEQmY/view?usp=sharing)
+* **Project Files Release Package (ZIP):** [GitHub Release v1.0](https://github.com/Roggeeerrrr/furuta-pendulum-hybrid-control/releases/tag/v1.0)
 * **Technical Report:** [`06_Report_and_Figures/Furuta_Pendulum_Technical_Report.pdf`](06_Report_and_Figures/Furuta_Pendulum_Technical_Report.pdf)
 
 ---
